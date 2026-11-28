@@ -1,7 +1,6 @@
 ![K10MainHeader](https://github.com/user-attachments/assets/77515f7c-60d1-4dc1-8020-6e88f625a872)
 # Hi Visitors, Developers, And Entrepreneurs 👋
 - Middle Microsoft Dynamics 365 CE Technical Lead | Wordpress Specialist
-- 🔔 I am Beginner 🔜 Pro
   
 Hi Visitors, Developers, And Entrepreneurs
 I Am Kasra Hosseini, And I Am Also Known As “K10” Or “KasraK10” On Social Media. I Was Born In 1994 And Hold A Bachelor’s Degree In Information Technology (IT). I Have Some experience in Front-End Web Developing, Utilizing Several Technologies And Programming Languages As Well.
